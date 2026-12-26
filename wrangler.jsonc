@@ -1,0 +1,10 @@
+{
+  // Cloudflare에 배포하는 설정. name은 Cloudflare 프로젝트 이름과 같아야 합니다.
+  "name": "promptbada",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "force-trailing-slash"
+  }
+}

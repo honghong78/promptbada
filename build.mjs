@@ -7,12 +7,15 @@ import matter from 'gray-matter';
 import { Marked } from 'marked';
 
 const OUT = 'dist', E = process.env;
-// 대표 주소: 도메인을 연결하면 Cloudflare 환경 변수 SITE_URL 에 https://도메인 을 넣으세요.
+// 대표 주소: 도메인을 연결하면 package.json 의 homepage 를 https://도메인 으로 바꾸세요.
 // CF_PAGES_URL 은 https://임시번호.프로젝트.pages.dev 형태라 임시번호를 떼어 냅니다.
 const pages = (E.CF_PAGES_URL || '').match(/^https:\/\/(?:[^.]+\.)?([^.]+\.pages\.dev)/);
-const SITE = (E.SITE_URL || (pages ? 'https://' + pages[1] : 'http://localhost:3000')).replace(/\/$/, '');
+const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+const SITE = (E.SITE_URL || pkg.homepage || (pages ? 'https://' + pages[1] : 'http://localhost:3000')).replace(/\/$/, '');
 // 관리 화면이 글을 저장할 저장소
-const REPO = E.CMS_REPO || JSON.parse(fs.readFileSync('package.json', 'utf8')).repository || 'OWNER/REPO';
+const REPO = E.CMS_REPO || pkg.repository || 'OWNER/REPO';
+// 주소가 정해지기 전에는 검색엔진에 등록되지 않게 함
+const READY = !SITE.includes('localhost');
 const read = f => fs.readFileSync(f, 'utf8');
 const json = f => JSON.parse(read(`content/settings/${f}.json`));
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';');
@@ -64,6 +67,7 @@ const urls = [], abs = u => u ? SITE + u : SITE + '/img/og.jpg';
 const org = { '@type': 'Organization', name: '프롬프트바다', alternateName: 'PromptBada', url: SITE + '/' };
 
 function page(url, { title, desc, img, ld = [], date, kind = 'website', index = true, file } = {}) {
+  index &&= READY || !E.CI;
   if (url === '/') main.prepend(hero); else hero.remove();
   if (!file) w.__render(url);
   const h1 = d.querySelector('main h1')?.textContent.replace(/\s+/g, ' ').trim();

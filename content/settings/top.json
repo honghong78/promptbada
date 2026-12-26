@@ -1,0 +1,22 @@
+{
+  "week": [
+    "reply",
+    "fridge",
+    "learn-easy"
+  ],
+  "month": [
+    "brief-long",
+    "polish",
+    "trip-plan"
+  ],
+  "iweek": [
+    "img-first",
+    "img-phone",
+    "img-profile"
+  ],
+  "imonth": [
+    "img-clean",
+    "card",
+    "img-land"
+  ]
+}

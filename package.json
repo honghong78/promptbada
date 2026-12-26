@@ -1,0 +1,19 @@
+{
+  "name": "promptbada",
+  "version": "1.0.0",
+  "private": true,
+  "description": "프롬프트바다 웹사이트",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "jsdom": "^31.3.0",
+    "marked": "^18.4.4"
+  },
+  "repository": "honghong78/promptbada"
+}

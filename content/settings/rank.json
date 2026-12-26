@@ -1,0 +1,86 @@
+{
+  "month": "2026년 6월",
+  "src": "https://www.aicpb.com/ko/ai-rankings/products/global-ai-rankings/websites",
+  "rows": [
+    {
+      "rank": 1,
+      "name": "ChatGPT",
+      "visits": "55.6억",
+      "change": "-3.29%",
+      "use": "글, 그림, 대화 두루두루",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "rank": 3,
+      "name": "Gemini",
+      "visits": "29.5억",
+      "change": "-1.51%",
+      "use": "구글 서비스를 자주 쓸 때",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "rank": 4,
+      "name": "Claude",
+      "visits": "9.66억",
+      "change": "-0.61%",
+      "use": "긴 글을 읽고 쓸 때",
+      "url": "https://claude.ai"
+    },
+    {
+      "rank": 8,
+      "name": "NotebookLM",
+      "visits": "2.23억",
+      "change": "-13.74%",
+      "use": "내가 올린 자료에서 답을 찾을 때",
+      "url": "https://notebooklm.google.com"
+    },
+    {
+      "rank": 9,
+      "name": "Grok",
+      "visits": "2.21억",
+      "change": "-13.28%",
+      "use": "X(트위터) 소식을 함께 볼 때",
+      "url": "https://grok.com"
+    },
+    {
+      "rank": 17,
+      "name": "Perplexity",
+      "visits": "1.21억",
+      "change": "-16.15%",
+      "use": "출처가 붙은 답이 필요할 때",
+      "url": "https://www.perplexity.ai"
+    },
+    {
+      "rank": 19,
+      "name": "DeepL",
+      "visits": "1.14억",
+      "change": "-5.37%",
+      "use": "번역할 때",
+      "url": "https://www.deepl.com"
+    },
+    {
+      "rank": 22,
+      "name": "Suno",
+      "visits": "7,655만",
+      "change": "-13.85%",
+      "use": "노래를 만들어 볼 때",
+      "url": "https://suno.com"
+    },
+    {
+      "rank": 49,
+      "name": "Gamma",
+      "visits": "2,473만",
+      "change": "-20.58%",
+      "use": "발표 자료 초안이 필요할 때",
+      "url": "https://gamma.app"
+    },
+    {
+      "rank": 64,
+      "name": "에이닷",
+      "visits": "1,628만",
+      "change": "-19.39%",
+      "use": "국내 서비스를 써 보고 싶을 때",
+      "url": ""
+    }
+  ]
+}
